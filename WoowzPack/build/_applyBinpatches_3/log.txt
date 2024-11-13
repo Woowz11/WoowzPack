@@ -1,0 +1,8 @@
+Java Launcher: F:\java\21\bin\java.exe
+Arguments: '--clean, C:\Users\woowz11\.gradle\caches\forge_gradle\mcp_repo\net\minecraft\joined\1.21-20240613.102039\joined-1.21-20240613.102039-srg.jar, --output, C:\Users\woowz11\.gradle\caches\forge_gradle\minecraft_user_repo\net\minecraftforge\forge\1.21-51.0.33\forge-1.21-51.0.33-binpatched.jar, --apply, C:\Users\woowz11\.gradle\caches\forge_gradle\minecraft_user_repo\net\minecraftforge\forge\1.21-51.0.33\forge-1.21-51.0.33-binpatches.lzma'
+Classpath:
+ - C:\Users\woowz11\.gradle\caches\forge_gradle\maven_downloader\net\minecraftforge\binarypatcher\1.2.0\binarypatcher-1.2.0-fatjar.jar
+Working directory: F:\WoowzPack\WoowzPack\build\_applyBinpatches_3
+Main class: net.minecraftforge.binarypatcher.ConsoleTool
+====================================
+Could not delete output file: C:\Users\woowz11\.gradle\caches\forge_gradle\minecraft_user_repo\net\minecraftforge\forge\1.21-51.0.33\forge-1.21-51.0.33-binpatched.jar
