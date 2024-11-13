@@ -9,7 +9,6 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
-import woowz.StaticValues;
 
 import static net.minecraft.client.Minecraft.checkModStatus;
 
@@ -20,7 +19,6 @@ public class MixinMinecraft {
         info.cancel();
 
         Minecraft M = (Minecraft)((Object)this);
-        StaticValues.minecraft = M;
 
         String Result = I18n.get("title", new Object[0]);
         String R_F = "";

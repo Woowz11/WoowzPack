@@ -1,7 +1,15 @@
 package woowz;
 
+import com.mojang.logging.LogUtils;
 import net.minecraft.client.Minecraft;
+import net.minecraft.server.packs.resources.ResourceManager;
+import net.minecraftforge.api.distmarker.Dist;
+import net.minecraftforge.api.distmarker.OnlyIn;
+import org.slf4j.Logger;
 
 public class StaticValues {
-    public static Minecraft minecraft;
+    public static final String ModID = "woowzpack";
+    public static final Logger Logger = LogUtils.getLogger();
+    public static Minecraft Minecraft;
+    public static ResourceManager ResourceManager;
 }

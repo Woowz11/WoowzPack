@@ -7,7 +7,7 @@
   "mixins": [
   ],
   "client": [
-    "MixinMinecraft"
+    "MixinMinecraft","MixinResourceLoadStateTracker","MixinTitleScreen","MixinPanoramaRenderer"
   ],
   "injectors": {
     "defaultRequire": 1

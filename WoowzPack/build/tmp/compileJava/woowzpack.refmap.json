@@ -1,11 +1,23 @@
 {
   "mappings": {
+    "woowz/mixin/MixinResourceLoadStateTracker": {
+      "Lnet/minecraft/client/ResourceLoadStateTracker;startReload(Lnet/minecraft/client/ResourceLoadStateTracker$ReloadReason;Ljava/util/List;)V": "Lnet/minecraft/client/ResourceLoadStateTracker;m_168557_(Lnet/minecraft/client/ResourceLoadStateTracker$ReloadReason;Ljava/util/List;)V"
+    },
+    "woowz/mixin/MixinPanoramaRenderer": {
+      "Lnet/minecraft/client/renderer/PanoramaRenderer;render(Lnet/minecraft/client/gui/GuiGraphics;IIFF)V": "Lnet/minecraft/client/renderer/PanoramaRenderer;m_110003_(Lnet/minecraft/client/gui/GuiGraphics;IIFF)V"
+    },
     "woowz/mixin/MixinMinecraft": {
       "Lnet/minecraft/client/Minecraft;createTitle()Ljava/lang/String;": "Lnet/minecraft/client/Minecraft;m_91270_()Ljava/lang/String;"
     }
   },
   "data": {
     "searge": {
+      "woowz/mixin/MixinResourceLoadStateTracker": {
+        "Lnet/minecraft/client/ResourceLoadStateTracker;startReload(Lnet/minecraft/client/ResourceLoadStateTracker$ReloadReason;Ljava/util/List;)V": "Lnet/minecraft/client/ResourceLoadStateTracker;m_168557_(Lnet/minecraft/client/ResourceLoadStateTracker$ReloadReason;Ljava/util/List;)V"
+      },
+      "woowz/mixin/MixinPanoramaRenderer": {
+        "Lnet/minecraft/client/renderer/PanoramaRenderer;render(Lnet/minecraft/client/gui/GuiGraphics;IIFF)V": "Lnet/minecraft/client/renderer/PanoramaRenderer;m_110003_(Lnet/minecraft/client/gui/GuiGraphics;IIFF)V"
+      },
       "woowz/mixin/MixinMinecraft": {
         "Lnet/minecraft/client/Minecraft;createTitle()Ljava/lang/String;": "Lnet/minecraft/client/Minecraft;m_91270_()Ljava/lang/String;"
       }
