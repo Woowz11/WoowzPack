@@ -7,7 +7,12 @@
   "mixins": [
   ],
   "client": [
-    "MixinMinecraft","MixinResourceLoadStateTracker","MixinTitleScreen","MixinPanoramaRenderer"
+    "MixinLoadingOverlay",
+    "MixinMinecraft",
+    "MixinMissingTextureAtlasSprite",
+    "MixinPanoramaRenderer",
+    "MixinTextureAtlas",
+    "MixinTitleScreen"
   ],
   "injectors": {
     "defaultRequire": 1

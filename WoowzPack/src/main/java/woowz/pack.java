@@ -22,5 +22,13 @@ public class pack {
         WP.Log("Woowzpack loaded!");
         StaticValues.Minecraft = Minecraft.getInstance();
         StaticValues.ResourceManager = StaticValues.Minecraft.getResourceManager();
+        StaticValues.TextureManager = StaticValues.Minecraft.getTextureManager();
+        ResourcePackUpdated();
+    }
+
+    public static void ResourcePackUpdated(){
+        WP.Log("Update Woowzpack Resources!");
+        WR.UpdateJsonObjects();
+        StaticValues.Minecraft.updateTitle();
     }
 }

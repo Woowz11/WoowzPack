@@ -44,6 +44,10 @@ public class MixinMinecraft {
             }
         }
 
-        info.setReturnValue(Result.replaceAll("\\{forge}",R_F).replaceAll("\\{version}",R_V).replaceAll("\\{line}",R_L).replaceAll("\\{connection}",R_T));
+        String result = Result.replaceAll("\\{forge}",R_F).replaceAll("\\{version}",R_V).replaceAll("\\{line}",R_L).replaceAll("\\{connection}",R_T);
+        if(result=="title"){ /*Я хз почему это не работает*/
+            result = "Minecraft* Forge "+R_V+" - Loading...";
+        }
+        info.setReturnValue(result);
     }
 }
